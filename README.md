@@ -41,7 +41,8 @@ Targets:
 ## Development
 
 ```bash
-bun run lint
+bun lint
+bun fmt
 bun check
 bun test
 bun run build

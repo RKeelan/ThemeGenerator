@@ -9,10 +9,7 @@
   },
   "scripts": {
     "build": "bun build ./src/index.ts --outfile ./dist/index.js && bun build ./src/cli.ts --outfile ./dist/cli.js --target bun",
-    "lint": "bun ./node_modules/eslint/bin/eslint.js . --max-warnings=0",
     "lint:pkg": "bun ./node_modules/npm-package-json-lint/dist/cli.js .",
-    "format": "bun ./node_modules/prettier/bin/prettier.cjs src test README.md package.json tsconfig.json eslint.config.mjs .github/workflows/ci.yml .prettierrc --write",
-    "format:check": "bun ./node_modules/prettier/bin/prettier.cjs src test README.md package.json tsconfig.json eslint.config.mjs .github/workflows/ci.yml .prettierrc --check",
     "test": "bun test"
   },
   "dependencies": {
@@ -21,13 +18,8 @@
     "jimp": "1.6.0"
   },
   "devDependencies": {
-    "@eslint/js": "10.0.1",
-    "@types/bun": "1.4.2",
-    "eslint": "10.10.0",
-    "eslint-config-prettier": "10.1.8",
+    "@types/bun": "1.5.0",
     "npm-package-json-lint": "11.0.0",
-    "prettier": "3.9.6",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.70.0"
+    "typescript": "6.0.3"
   }
 }
